@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment Form Example</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="container py-5">
+  <div class="card shadow-sm">
+    <div class="card-header">
+      <h4 class="mb-0">Payment form example</h4>
+    </div>
+
+    <div class="card-body">
+      <div class="alert alert-danger" role="alert">
+        Some fields are missing
+      </div>
+
+      <form novalidate>
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="cardNumber" class="form-label">Card #</label>
+            <input type="text" class="form-control" id="cardNumber" placeholder="XXXXXXXXXXXXXXXX" pattern="[0-9]{16}" required>
+            <div class="invalid-feedback">Please enter a valid 16-digit card number.</div>
+          </div>
+
+          <div class="col-md-3">
+            <label for="cvc" class="form-label">CVC #</label>
+            <input type="text" class="form-control" id="cvc" placeholder="0000" pattern="[0-9]{3,4}" required>
+            <div class="invalid-feedback">Enter a valid CVC (3–4 digits).</div>
+          </div>
+
+          <div class="col-md-3">
+            <label for="amount" class="form-label">Amount</label>
+            <div class="input-group">
+              <span class="input-group-text">$</span>
+              <input type="number" class="form-control" id="amount" placeholder="Amount" min="1" step="0.01" required>
+              <div class="invalid-feedback">Enter a valid amount.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="firstName" class="form-label">First Name</label>
+            <input type="text" class="form-control" id="firstName" required>
+            <div class="invalid-feedback">First name is required.</div>
+          </div>
+          <div class="col-md-6">
+            <label for="lastName" class="form-label">Last Name</label>
+            <input type="text" class="form-control" id="lastName" required>
+            <div class="invalid-feedback">Last name is required.</div>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="city" class="form-label">City</label>
+            <input type="text" class="form-control" id="city" required>
+            <div class="invalid-feedback">City is required.</div>
+          </div>
+
+          <div class="col-md-3">
+            <label for="state" class="form-label">State</label>
+            <select class="form-select" id="state" required>
+              <option value="">Pick a state</option>
+              <option>California</option>
+              <option>Florida</option>
+              <option>Texas</option>
+              <option>New York</option>
+            </select>
+            <div class="invalid-feedback">Please select a state.</div>
+          </div>
+
+          <div class="col-md-3">
+            <label for="zip" class="form-label">Postal Code</label>
+            <input type="text" class="form-control" id="zip" pattern="[0-9]{5}" required>
+            <div class="invalid-feedback">Enter a 5-digit ZIP code.</div>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">We accept:</label><br>
+          <div class="bg-secondary-subtle p-2 rounded d-inline-block">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png" alt="MasterCard" width="40">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg" alt="Visa" width="40">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Diners_Club_Logo3.svg" alt="Diners Club" width="40">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/American_Express_logo_%282018%29.svg" alt="Amex" width="40">
+          </div>
+        </div>
+
+        <div class="row mb-3 justify-content-end">
+        <div class="col-md-6">
+    <label for="message" class="form-label">Message</label>
+    <textarea class="form-control" id="message" rows="3">Add any notes here.</textarea>
+    </div>
+    </div>
+   
+        <div class="d-flex justify-content-end border-top pt-3">
+          <button type="reset" class="btn btn-secondary me-2">Cancel</button>
+          <button type="submit" class="btn btn-primary">Send</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+</body>
+</html>
